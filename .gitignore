@@ -1,0 +1,9 @@
+# Skill package files (generated)
+*.skill
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
